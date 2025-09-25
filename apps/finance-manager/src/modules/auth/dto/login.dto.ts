@@ -6,7 +6,7 @@ const loginSchema = z.object({
   password: z
     .string()
     .min(8, 'Password must be at least 8 characters')
-    .default('password123'),
+    .default('userr123'),
 });
 
 export class LoginDto extends createZodDto(loginSchema) {}
