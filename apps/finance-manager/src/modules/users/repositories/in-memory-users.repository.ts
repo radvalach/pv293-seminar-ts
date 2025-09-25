@@ -114,7 +114,7 @@ export class InMemoryUsersRepository {
       {
         name: 'Regular User',
         email: 'user@example.com',
-        password: 'user123',
+        password: 'userr123',
       },
     ];
 
